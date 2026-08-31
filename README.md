@@ -1,6 +1,6 @@
 # Mein erstes Projekt
 
-Das ist mein erstes Projekt auf GitHub. Ich benutze es, um zu lehrnen, wie man
+Das ist mein erstes Projekt auf GitHub. Ich benutze es, um zu lernen, wie man
 einen Pull Request erstellt.
 
 ## Über dieses Projekt
